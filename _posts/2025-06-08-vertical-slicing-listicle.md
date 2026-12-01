@@ -109,7 +109,7 @@ My personal opinion: in order to enable and get its benefits, you need some prin
   - Operations
   - Interface variations
   - Business rule variations
-- [SPIDR – five simple techniques for a perfectly split user story](https://blogs.itemis.com/en/spidr-five-simple-techniques-for-a-perfectly-split-user-story) (6 min. read)
+- [SPIDR – five simple techniques for a perfectly split user story](https://www.mountaingoatsoftware.com/agile/five-simple-but-powerful-ways-to-split-user-stories) (6 min. read)
   - A technique by [Mike Cohn](https://www.mountaingoatsoftware.com/company/about-mike-cohn)
 - [Splitting User Stories](https://www.agilelearninglabs.com/wp-content/uploads/2013/05/Splitting-User-Stories.pdf), from Agile Learning Labs
   - **Conjunctions**: look for connector words, e.g. and, or, if, when, but, etc.
