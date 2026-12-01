@@ -1,7 +1,7 @@
 ---
 title: "Vertical Slicing Listicle"
 date: 2025-06-08T19:41:41+02:00
-last_modified_at: 2026-02-15T18:21:41+02:00
+last_modified_at: 2026-12-01T17:50:41+02:00
 toc: true
 toc_label: "Table of Contents"
 toc_icon: "chalkboard-teacher"
@@ -16,6 +16,20 @@ tags:
   - story-slicing
   - vertical-slicing
 ---
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents** *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [What is slicing?](#what-is-slicing)
+- [Why do we "need" stories?](#why-do-we-need-stories)
+- [Some techniques and heuristics](#some-techniques-and-heuristics)
+- [Workshops](#workshops)
+- [Related interesting resources](#related-interesting-resources)
+  - [LLMs](#llms)
+- [Further interesting topics, tools, and techniques](#further-interesting-topics-tools-and-techniques)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 Every time I arrive to a new company or team, one of the first things that I get myself doing is talking about **vertical slicing**: why it matters, techniques, workshops, etc. And then, I take a look for the n-th time to the resources I have saved in Notion, Drive, GitHub, or my hard-drive (distributed systems have their drawbacks 🤣), in order to share them (because... well, you know, sharing is caring 😄).
 
@@ -121,7 +135,6 @@ My personal opinion: in order to enable and get its benefits, you need some prin
       - User story mapping
 - [Slicing Functionality: Alternate Paths](https://xp123.com/slicing-functionality-alternate-paths/)
 
-
 ## Workshops
 
 - [Elephant Carpaccio (by Alistair Cockburn)](https://alistaircockburn.com/Elephant-Carpaccio)
@@ -164,6 +177,10 @@ My personal opinion: in order to enable and get its benefits, you need some prin
 - [Bokata: Vertical Slicing & Task Decomposition Prompt Framework](https://github.com/abrahamvallez/bokata-skills), by Abraham Vállez
   - Bokata is a prompt engineering framework designed to guide Large Language Models (LLMs) in decomposing complex software requirements into incremental, high-value, and actionable development plans.
   - Using techniques like Vertical Slicing and User Story Mapping, Bokata transforms vague ideas or large PRDs into a structured "Walking Skeleton" and a prioritized backlog of functional increments.
+- Skills
+  - [`/small-safe-steps`](https://github.com/eferro/skill-factory/tree/main/output_skills/practices/small-safe-steps) by Eduardo Ferro
+  - [`/to-ticket`](https://github.com/mattpocock/skills/blob/main/skills/engineering/to-ticket) by Matt Pocock
+    - Not the best naming... 😖
 
 ## Further interesting topics, tools, and techniques
 
