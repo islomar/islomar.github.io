@@ -61,7 +61,7 @@ Although the goal of this post is not to explain what vertical slicing is and it
                  text-align: center;
                  width: 50%;">
     <img src="{{ '/assets/images/vertical_slicing_1.png' | relative_url }}"
-         alt="Is this the alt??"
+         alt="Diagram of four stacked horizontal layers (UI, Application, Domain and Database) with one vertical slice cutting through all of them"
          style="max-width:100%; height:auto;">
     <figcaption style="width: 100%; text-align: center; margin: 0;">
       <em>(from <a href="https://www.gianty.com/vertical-slice-game-development/"
