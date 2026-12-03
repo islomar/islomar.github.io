@@ -5,6 +5,7 @@ last_modified_at: 2026-12-01T17:50:41+02:00
 toc: true
 toc_label: "Table of Contents"
 toc_icon: "chalkboard-teacher"
+excerpt: "The resources, techniques and workshops about vertical slicing that I have found valuable, in a single place."
 lang: en
 ref: vertical-slicing-listicle
 categories:
@@ -16,20 +17,6 @@ tags:
   - story-slicing
   - vertical-slicing
 ---
-
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents** *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [What is slicing?](#what-is-slicing)
-- [Why do we "need" stories?](#why-do-we-need-stories)
-- [Some techniques and heuristics](#some-techniques-and-heuristics)
-- [Workshops](#workshops)
-- [Related interesting resources](#related-interesting-resources)
-  - [LLMs](#llms)
-- [Further interesting topics, tools, and techniques](#further-interesting-topics-tools-and-techniques)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 Every time I arrive to a new company or team, one of the first things that I get myself doing is talking about **vertical slicing**: why it matters, techniques, workshops, etc. And then, I take a look for the n-th time to the resources I have saved in Notion, Drive, GitHub, or my hard-drive (distributed systems have their drawbacks 🤣), in order to share them (because... well, you know, sharing is caring 😄).
 
@@ -202,3 +189,5 @@ My personal opinion: in order to enable and get its benefits, you need some prin
 - [Ports & Adapters, aka "Hexagonal Architecture"](https://alistair.cockburn.us/hexagonal-architecture)
 
 Feel free to suggest other resources that you have found helpful, insightful, or illuminating!! 😊🙏
+
+<!-- DOCTOC SKIP -->
