@@ -1,7 +1,7 @@
 ---
 title: "Wall of kudos: a tool for impostor syndrome moments"
-date: 2026-12-03T20:30:00+01:00
-last_modified_at: 2026-12-03T20:30:00+01:00
+date: 2026-12-03T17:25:00+01:00
+last_modified_at: 2026-12-03T17:25:00+01:00
 toc: true
 toc_label: "Table of Contents"
 toc_icon: "chalkboard-teacher"
@@ -18,19 +18,6 @@ tags:
   - feedback
   - mental-health
 ---
-
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents** _generated with [DocToc](https://github.com/thlorenz/doctoc)_
-
-- [Brag document vs. wall of kudos](#brag-document-vs-wall-of-kudos)
-- [What goes in it](#what-goes-in-it)
-- [My rules](#my-rules)
-- [When I open it](#when-i-open-it)
-- [What it taught me](#what-it-taught-me)
-- [How to start yours](#how-to-start-yours)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 I'll cut to the chase: I have a Google Slides deck called **"Wall of kudos"**, and its subtitle says what it's for: _brag document for "impostor syndrome" moments_. It holds screenshots of things people have told me about me or my work. When my head tells me I am a fraud, I open it.
 
@@ -102,3 +89,5 @@ Rereading those sentences recharges my batteries when I get exhausted or doubt i
 It takes ten minutes. The next time impostor syndrome shows up, you will have evidence ready 💪💃🫶🫶🫶
 
 N.B.: We are not what other people say about us, good or bad. If you never get any positive feedback, you are just as worthy 🫶
+
+<!-- DOCTOC SKIP -->
