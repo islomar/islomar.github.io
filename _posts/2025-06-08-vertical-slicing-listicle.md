@@ -144,7 +144,7 @@ My personal opinion: in order to enable and get its benefits, you need some prin
 
 - [Intelligent vertical slicing and feature decomposition for Claude Code using the Hamburger Method and radical vertical slicing techniques](https://github.com/abrahamvallez/bokata-slicer-cc)
 - [Developing Software: Postponing Decisions and Working in Small Steps](https://www.eferro.net/2025/01/developing-software-postponing.html) by Edu Ferro (17 min. read)
-- [MMMSS: Many More Much Smaller Steps](https://www.geepawhill.org/series/many-more-much-smaller-steps/), a great series of articles by Geepaw Hil
+- [MMMSS: Many More Much Smaller Steps](https://www.geepawhill.org/series/many-more-much-smaller-steps/), a great series of articles by GeePaw Hill
 - [Think About How You Organize Your Work](https://docs.google.com/document/d/1bXAGIueSCZiclhVD_uNph4BzO47EHpkw/edit), by Don Reinertsen (4 min. read)
 - [Lean Software development: The art of postponing decisions](https://www.eferro.net/2022/08/software-development-art-of-postponing.html) by Edu Ferro (9 min. read)
 - [Five common story mapping mistakes](https://jpattonassociates.com/5-story-mapping-mistakes/) by Jeff Patton (8 min. read)
