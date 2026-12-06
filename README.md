@@ -85,6 +85,8 @@ It is configured with hot reload.
 
 ## TO DO
 
+- follow.it instead of MailChimp?
+  - Used by <https://www.modestosanjuan.com/posts/who-owns-the-story/>
 - Last modified at:
   - <https://github.com/gjtorikian/jekyll-last-modified-at>
   - ¿Ya aparece?

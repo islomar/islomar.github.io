@@ -42,7 +42,7 @@ The **wall of kudos** is the other half: what **other people** said about you or
 Anything that captures someone taking the time to tell me that my work, my presence, or something I did made a positive difference to them. Here are a few examples:
 
 - Kudos during a retrospective.
-- Messages I received after giving a talk, on LinkedIn, Mastodon, Twitter (f*** Musk), through a survey, or by email.
+- Messages I received after giving a talk, on LinkedIn, Bluesky, Mastodon, Twitter (f*** Musk), through a survey, or by email.
 - Notes from colleagues when I left a company.
 - A Slack message from a manager about a project.
 - Feedback from a 360-degree review.
