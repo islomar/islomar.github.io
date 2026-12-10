@@ -183,6 +183,16 @@ If you're just interested in public videos, you can find them in [this YouTube p
 - _Where_: [Alea Soluciones](https://www.alea-soluciones.com/){:target="_blank"}{:rel="noopener noreferrer"}
 - [Slides](https://t.ly/PdVj){:target="_blank"}{:rel="noopener noreferrer"}
 
+### **Polymer 101** (2016)
+
+- [Slides](https://speakerdeck.com/islomar/polymer-101){:target="_blank"}{:rel="noopener noreferrer"}
+- _Topics_: Polymer, web-components, frontend
+
+### **Functional testing with Geb** (2015)
+
+- [Slides](https://speakerdeck.com/islomar/functional-testing-with-geb){:target="_blank"}{:rel="noopener noreferrer"}
+- _Topics_: testing, functional-testing, Geb, Groovy, browser-automation
+
 ## WORKSHOPS
 
 ### **Lean development: postponing decisions** (2022)
